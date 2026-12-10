@@ -1,6 +1,6 @@
+December 05, 2026
 
 „Aus der Zukunft lernen“
-Ab2211 December 05, 2026
 
 Eine ganz persönliche Stellungnahme zu Franz Brüggemeiers Festrede „Aus der Zukunft lernen“,  in der Franz der Frage nachgeht, wie verlässlich computergestützte Zukunftsmodelle sind, ob sie uns den richtigen Weg weisen können und was uns der Blick in die Geschichte über große gesellschaftliche Umbrüche lehrt. 
 
