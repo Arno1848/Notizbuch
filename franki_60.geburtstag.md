@@ -2,7 +2,7 @@
 layout: default
 title: franki_60.geburtstag
 ---
-16.Juni 2018
+Juni 16, 2018
 
 Glückwunsch Frankie zum 60.Geburtstag.
 
