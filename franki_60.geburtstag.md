@@ -3,7 +3,7 @@ layout: default
 title: franki_60.geburtstag
 ---
 
-Hier ist der Video-Clip aus Google Drive:
+Glückwunsch Frankie zum 60.Geburtstag.
 
 <iframe
   src="https://drive.google.com/file/d/1wMCazdyBvdT2PVaqp_BA0yBI6sM0Kg0I/preview"
