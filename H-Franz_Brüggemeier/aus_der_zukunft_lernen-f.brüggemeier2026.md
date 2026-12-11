@@ -1,3 +1,5 @@
+November 09, 2026
+
 Aus der Zukunft lernen
 
 Doch nun zu meinem Vortrag: Aus der Zukunft lernen. Einige von Ihnen haben diesen Titel vielleicht mit Erstaunen gelesen und vermutet, dass es sich dabei um einen Tippfehler handelt. Denn wie sollen wir aus der Zukunft lernen, wenn wir gar nicht wissen, wie diese aussieht. Schon aus der Vergangenheit zu lernen, fällt schwer. Können Erfahrungen, die weit zurückliegen, bei heutigen Herausforderungen tatsächlich Orientierung bieten?
@@ -64,10 +66,6 @@ Mit diesen Hinweisen will ich es bewenden lassen. Fraglos können wir darüber d
 Es ist wichtig, die Gefahr von höheren Temperaturen und deren Auswirkungen zu betonen und Gegenmaßnahmen zu fordern. Doch es ist problematisch, wenn das zu unrealistischen Forderungen und Erwartungen führt. Denn diese werden enttäuscht. Dann setzt die Suche nach Sündenböcken ein. Regierungen, Parteien und Politik generell wird vorgeworfen, sie hätten versagt. Die ohnehin verbreitete Politikverdrossenheit nimmt weiter zu. Wenn historisches Wissen dazu beitragen kann, diese Enttäuschungen zu vermeiden und realistische Erwartungen zu erzeugen, ist das eine wichtige Aufgabe – nicht nur für eine effektive Klimapolitik, sondern auch für den Zusammenhalt unserer Gesellschaft.
 
 Vielen Dank
-
-
-
-
 
 
 Ulrich Beck wiederum, in den 1980er und 1990er Jahren der einflussreichste deutsche Soziologe, bezeichnete die politischen großen Parteien als „Dinosaurier einer ausgehenden Industrieepoche“, als „Museen an der Regierung“. Sie sein unfähig, auf die aktuellen Herausforderungen zu reagieren und müssten entkernt, d.h. „unter Beibehaltung und Pflege der Fassadenkonstanz im Innern aus- und umgeräumt“ werden. Nur so könne der Umbau der Parteienlandschaft und Staatsaufgaben gelingen.
