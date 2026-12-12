@@ -3,7 +3,7 @@ layout: default
 title: ene_besuch_em_akk
 ---
 
-November, 15 2026
+November 15, 2026
 
 Ene Besuch em AKK
 
