@@ -1,3 +1,7 @@
+---
+layout: default
+title: aus_der_zukunft_lernen
+---
 December 05, 2026
 
 „Aus der Zukunft lernen“
