@@ -1,3 +1,7 @@
+---
+layout: default
+title: franki_60.geburtstag
+---
 December 05, 2026 
 
 „Ja, der Franz, ja der kann’s“
