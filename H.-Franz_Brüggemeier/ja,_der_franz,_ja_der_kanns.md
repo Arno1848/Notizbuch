@@ -1,6 +1,6 @@
 ---
 layout: default
-title: „Ja, der Franz, ja der kann’s“
+title: ja,_der_franz,_ja_der_kanns
 ---
 December 05, 2026 
 
