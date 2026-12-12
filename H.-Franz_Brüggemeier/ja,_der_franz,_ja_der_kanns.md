@@ -1,6 +1,6 @@
 ---
 layout: default
-title: franki_60.geburtstag
+title: „Ja, der Franz, ja der kann’s“
 ---
 December 05, 2026 
 
