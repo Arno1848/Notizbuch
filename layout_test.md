@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: size1.3
 title: layout_test
 ---
 Decmber 12, 2026
