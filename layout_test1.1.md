@@ -1,7 +1,4 @@
----
-layout: size1.1
-title: layout_test
----
+
 Decmber 12, 2026
 
 
