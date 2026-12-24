@@ -25,7 +25,8 @@ Abertausende Menschen auf dem Petersplatz liegen sich weinend in den Armen. Nie 
 
 Weltfrieden. Endlich Weltfrieden.
 
-Und im geöffneten Himmel sieht man John Lennon (den Klugscheißer, der es schon immer wusste): "Imagine. There's only rock n' roll and JGJ"
+Und im geöffneten Himmel sieht man John Lennon (den Klugscheißer, der es schon immer wusste):\
+"Imagine. There's only rock n' roll and JGJ"
 
 Und dann wache ich auf...\
 Oh, Mannomann. Gott sei Dank. Wo kommt das denn auf einmal her?\
