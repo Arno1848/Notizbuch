@@ -23,16 +23,16 @@ Was hier nach "lustigen alten Herren" klingt ist in Wahrheit eine global agieren
 
 An dieser Stelle ist die Philosophiestunde beendet und wir wenden uns dem Alltäglichen und Privaten zu, denn auch in der Tennisabteilung des ETB's haben sich mehrere GmbAs etabliert, die natürlich alle mit dem Tennisspielen zu tun haben.
 
-* Zum Beispiel die "ek.Ölker"-GmbA mit ihrer Marke "Ouzo-Cup".
+* Zum Beispiel die ***"ek.Ölker"-GmbA*** mit ihrer Marke "Ouzo-Cup".
 Ein konspirativer Zirkel rüstiger PreGrands veranstaltet jedes Jahr einen "Tenniswettbewerb" (hahaha), mit dem Ziel möglichst viel Geld einzusammeln, um dieses dann bei einem opulenten Jahresabschlussmahl auf den Kopp zu hauen. Welche Rolle der beliebte griechische Schnaps dabei spielt (immerhin Namensgeber der Marke), kann man nur mutmaßen. Machen wir hier aber nicht.
 (Oder doch, ich versuch‘s mal: wahrscheinlich dient der Anisglibber als biologischer Rostlöser für verkalkte Gelenke und als Wahrheitsserum für die eigene Leistungsklasse)
-* Jeder kennt die "rw.Olf"-GmbA mit ihrer Marke "Doppelspaß" (Achtung, hier wird's jetzt seriös): 
+* Jeder kennt die ***"rw.Olf"-GmbA*** mit ihrer Marke "Doppelspaß" (Achtung, hier wird's jetzt seriös): 
 Was der Initiator Raíner mit dieser Marke auf die Beine gestellt hat, kann man nicht genug loben und bewundern. Seit 8 Jahren ist der "Doppelspaß" schon fester Bestandteil des Clublebens und ein großer Gewinn für den Verein. Im Tennis-Ticker-2025-Ausg.9 stellt Rainer seine Marke ausführlich vor. Ein MustRead.
 Irgendwer muss Rainer jetzt mal für das Bundesverdienstkreuz vorschlagen oder zumindest für die Leitung des Stadtreinigungsamtes (denn wenn einer Chaos in Ordnung verwandeln kann, dann darf er nicht in Rente gehen). 
-*Und nicht zu vergessen natürlich die "kt.Ensil"-GmbA mit ihrer Marke "Tennis-Ticker"
+* Und nicht zu vergessen natürlich die ***"kt.Ensil"-GmbA*** mit ihrer Marke "Tennis-Ticker"
 Der "Tennis-Ticker" ist das publizistische Zentralorgan und Aushängeschild des Vereins und ein ganz essentieller Bestandteil im Club. Man kann sich Tennis-ETB ohne den Ticker gar nicht mehr vorstellen. Karin stemmt hier im Alleingang ein Riesending. Mit viel Humor, mit klarer Kante und redaktioneller Akribie informiert, kritisiert und ordnet sie, und hält uns auch immer mal wieder den Spiegel vor – und das ist bei der optischen Verfassung einiger Mitglieder eine echte Mutprobe. Chapeau, Karin.
 
-Und nun wankt SIE also ins Licht: Die „Alte Säcke“-GmbA mit ihrer Marke „JGJ“.\
+Und nun wankt SIE also ins Licht: ***Die „Alte Säcke“-GmbA mit ihrer Marke „JGJ“***.\
 Mag ja diese GmbA selbst nach Jahren noch jung sein, diese Typen aber haben alle eine 7 auf dem Tacho. Selbstbewusst und starrsinnig sehen sich die alten Säcke ganz in der Tradition der profilierten ETB-GmbAs.
 Vielleicht war es das Vorbild "Ouzo-Cup" oder das Fehlen einer Clubmeisterschaft, vielleicht aber auch die panische Angst vor der Häkelgruppe im Seniorenheim oder ein letztes hormonelles Aufbäumen gegen das Unvermeidliche.\
 WIE auch immer. WARUM auch immer: "JGJ" war unausweichlich...
