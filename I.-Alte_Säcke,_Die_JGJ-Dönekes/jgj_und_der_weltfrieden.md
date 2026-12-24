@@ -48,7 +48,7 @@ Am Ende hat Werner das Spiel verdient im Matchtiebreak gewonnen. Sei's vergönnt
 So schaut's aus.
 
 Und jetzt stellen wir nochmal klar, was es mit diesem JGJ-Kappes auf sich hat.
-Auf die päjorativen Provokationen vom Anfang werde ich nicht weiter eingehen. 
+Auf die pejorativen Provokationen vom Anfang werde ich nicht weiter eingehen. 
 Weitergehen wird aber natürlich "Jeder gegen Jeden". Und zwar ganz entspannt und total privat, ohne Tiktok und ohne Roger. Nur die talentbefreiten alten Säcke vom ETB.
 
 WeißeBescheid Arno
