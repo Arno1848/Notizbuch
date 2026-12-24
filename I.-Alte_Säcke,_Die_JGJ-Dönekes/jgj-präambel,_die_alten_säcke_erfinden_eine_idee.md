@@ -4,7 +4,7 @@ ETB-Senioren-Clubmeisterschaft  -  Präambel JGJ
 
 oder
 
-Jeder gegen Jeden – Alte Säcke erfinden eine Idee
+# Jeder gegen Jeden – Alte Säcke erfinden eine Idee
 
 Die ETB-Tennisabteilung ist ein traditionsreicher großer Verein. 
 Wer genau hinschaut, findet in diesem Verein eine auffällig überrepräsentierte Gruppe seltsamer Vögel: Es sind die alten Säcke.
