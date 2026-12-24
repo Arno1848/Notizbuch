@@ -11,13 +11,13 @@ GmbAs sind die heimlichen Architekten der Weltgeschichte und die eigentlichen Be
 
 GmbAs sind auch heute voll im Trend, und jeder kennt sie. Die wahnsinnigen, die unheilvollen, die unverzichtbaren:
 
-Die „MAGA“-GmbA (MakeAmericaGreatAgain): 
+* Die „MAGA“-GmbA (MakeAmericaGreatAgain): 
 Ein US-amerikanisches Franchise-Unternehmen unter der Knute eines orangefarbenen Immobilien-Messias, der so viel heiße Luft produziert, dass er den Klimawandel im Alleingang befeuert. Ihr Auftrag: Die totale Kernschmelze des gesunden Menschenverstands. Mit der Subtilität eines Presslufthammers wird hier so lange gegen die Grundfesten der Zivilisation gekloppt, bis auch der letzte Rest Anstand wegbröselt. Für diese GmbA sind Machtmissbrauch, Erpressung und jede andere Form krimineller Methoden ein Geschäftsmodell, das auf der festen Überzeugung fußt, dass man die Welt ruhig in Schutt und Asche legen kann – solange der Rasen auf dem eigenen Golfplatz noch grün genug ist für ein gemogeltes Par. 
 
-Die „WAM“-GmbA (WeißeAlteMänner): 
+* Die „WAM“-GmbA (WeißeAlteMänner): 
 Was hier nach "lustigen alten Herren" klingt ist in Wahrheit eine global agierende, sehr einflussreiche Holding mit der gnadenlosen Überzeugung, dass einem die Welt gehört. Da werden Privilegien und Ansichten verbissen verteidigt. Wir reden hier über einen patriarchalen Schutzwall, der seit Jahrhunderten hält (und vielleicht für immer halten wird?)
 
-Die Charity-GmbAs mit sympathischen Ablegern wie das „Rote Kreuz“ oder die „Tafeln“. Ihr Auftrag ist die Reparatur der Welt – eine Sisyphusarbeit, bei der man ständig den Müll wegräumen muss, den die oben genannten GmbAs hinterlassen haben.
+* Die Charity-GmbAs mit sympathischen Ablegern wie das „Rote Kreuz“ oder die „Tafeln“. Ihr Auftrag ist die Reparatur der Welt – eine Sisyphusarbeit, bei der man ständig den Müll wegräumen muss, den die oben genannten GmbAs hinterlassen haben.
 
 ***
 
