@@ -1,6 +1,6 @@
 Dezember 29, 2023
 
-JGJ und der Weltfrieden
+# **JGJ und der Weltfrieden**
 
 "JGJ? .... Äh...Wie bitte? "\
 "Na, dieses "JederGegenJeden"-Tennis-Dings  -  sie haben es schon wieder gemacht, die alten Säcke."\
