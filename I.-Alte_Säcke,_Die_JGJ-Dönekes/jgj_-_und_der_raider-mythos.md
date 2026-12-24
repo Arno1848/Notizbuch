@@ -45,7 +45,7 @@ Die „Alten Säcke“ zeigen damit einmal mehr, was wahre Innovationskraft bede
 Man wartet lange genug, bis etwas Tradition ist – und dann benennt man es einfach um.\
 So entsteht Geschichte. So entsteht Marke. So entsteht ***Joggel***.
 
-In diesem Sinne: Gehet hin und joggelt!
+In diesem Sinne: Gehet hin und joggelt!\
 WeißeBescheid Arno
 
 
