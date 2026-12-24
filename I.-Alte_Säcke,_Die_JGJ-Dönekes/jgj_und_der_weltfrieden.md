@@ -20,13 +20,13 @@ Roger Federer überreicht einen tonnenschweren JGJ-Pokal.
 
 Man traut seinen Augen nicht.
 
-Plötzlich steht Papst Donald auf der Loggia über dem Eingang des Petersdoms und setzt an für den Segen "Urbi et Orbi". Doch dann öffnet sich der Himmel und der Papst wird von einer göttlichen Eingebung getroffen. Donald spricht ... und ein prophetisches "J. G. J." schallt hinaus in die Stadt und die Welt.\
+Plötzlich steht Papst Donald auf der Loggia über dem Eingang des Petersdoms und setzt an für den Segen "Urbi et Orbi". Doch dann öffnet sich der Himmel und der Papst wird von einer göttlichen Eingebung getroffen. Donald spricht ... und ein prophetisches ***"J. G. J."*** schallt hinaus in die Stadt und die Welt.\
 Abertausende Menschen auf dem Petersplatz liegen sich weinend in den Armen. Nie dagewesene Szenen in urbi et orbi ... Die ganze Welt ist betört von der Weisheit dieses Papstes.
 
 Weltfrieden. Endlich Weltfrieden.
 
 Und im geöffneten Himmel sieht man John Lennon (den Klugscheißer, der es schon immer wusste):\
-"Imagine. There's only rock n' roll and JGJ"
+*"Imagine. There's only rock n' roll and JGJ"*
 
 Und dann wache ich auf...\
 Oh, Mannomann. Gott sei Dank. Wo kommt das denn auf einmal her?\
