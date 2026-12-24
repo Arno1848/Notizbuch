@@ -48,6 +48,7 @@ So entsteht Geschichte. So entsteht Marke. So entsteht ***Joggel***.
 In diesem Sinne: Gehet hin und joggelt!\
 WeißeBescheid Arno
 
+***
 
 (*) deutsche Sprache, schwere Sprache:
 In Deutschland gibt es zahlreiche Institutionen, Behörden und Organisationen, die sich mit der deutschen Sprache beschäftigen – normativ, wissenschaftlich, pädagogisch oder kulturpolitisch:
