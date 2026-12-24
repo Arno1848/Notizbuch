@@ -1,12 +1,13 @@
 Juni, 2023
 
 ETB-Senioren-Clubmeisterschaft  -  Präambel JGJ
+
 oder
+
 Jeder gegen Jeden – Alte Säcke erfinden eine Idee
 
 Die ETB-Tennisabteilung ist ein traditionsreicher großer Verein. 
-Wer genau hinschaut, findet in diesem Verein eine auffällig überrepräsentierte Gruppe seltsamer Vögel: Es sind die alten Säcke. 
-
+Wer genau hinschaut, findet in diesem Verein eine auffällig überrepräsentierte Gruppe seltsamer Vögel: Es sind die alten Säcke.
 Diese Truppe umfasst mittlerweile weit über 25 Exemplare.
 Alle sind über 65 und alle spielen noch Turniertennis.
 Fast alle sind Rentner und fast alle haben noch ambitionierte sportliche Ziele.
