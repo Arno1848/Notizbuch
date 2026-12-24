@@ -2,12 +2,9 @@ Dezember 29, 2023
 
 JGJ und der Weltfrieden
 
-"JGJ? .... Äh...Wie bitte? "
-
-"Na, dieses "JederGegenJeden"-Tennis-Dings  -  sie haben es schon wieder gemacht, die alten Säcke."
-
-"Nein!"
-
+"JGJ? .... Äh...Wie bitte? "\
+"Na, dieses "JederGegenJeden"-Tennis-Dings  -  sie haben es schon wieder gemacht, die alten Säcke."\
+"Nein!"\
 "Doch! Diese Spinner ziehen das jetzt tatsächlich jedes Jahr knallhart durch, diesen JGJ-Kappes. Sie nennen es jetzt sogar schon Seniorenclubmeisterschaft, das musse dir ma reintun. So 'ne Art wettbewerbsbefreiter Wettbewerb, mit Internetauftritt, Präambel, Handy-App und watweißich noch fürn Kokolores. Ma ehrlich, bei den alten Knackern zieht's doch wohl im Oberstübchen.
 Hinter vorgehaltener Hand reden die sogar schon ganz schamlos von Tradition. Das ist kaum noch auszuhalten. Morgen wird da aus einer drei eine fünf, und übermorgen sind es auf einmal 10 Jahre. Und eh du dich versiehst, ist dieser Mumpitz dann auf einmal ein jahrhundertealtes germanisches Brauchtum."
 
